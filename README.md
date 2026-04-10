@@ -3,8 +3,8 @@
 ## 실험 및 결과 (Experiments & Results)
 
 사용자 친화적 UI/UX 변경
-![실행화면](<img width="1259" height="2345" alt="streamlit_추천결과" src="https://github.com/user-attachments/assets/a91b9702-662f-48ea-885a-11913ef78d48" />
-)
+<실행화면>
+<img width="1259" height="2345" alt="streamlit_추천결과" src="https://github.com/user-attachments/assets/d1671c3d-c555-4b40-8dba-f4a2489612fa" />
 
 *실제 구동 화면: 넷플릭스 감성의 다크 테마와 반응형 2열 카드 레이아웃 적용*
 
